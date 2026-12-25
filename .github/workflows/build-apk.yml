@@ -30,9 +30,9 @@ jobs:
           npx cap add android
           npx cap sync android
              mkdir -p assets
-        cp 1798194410877.jpg assets/icon.png
-        npm install -D @capacitor/assets
-        npx capacitor-assets generate --android --iconBackgroundColor '#111827' --iconBackgroundColorDark '#111827'
+             cp 1798194410877.jpg assets/icon.png
+             npm install -D @capacitor/assets
+             npx capacitor-assets generate --android --iconBackgroundColor '#111827' --iconBackgroundColorDark '#111827'
       - name: Build Debug APK
         working-directory: android
         run: ./gradlew assembleDebug
