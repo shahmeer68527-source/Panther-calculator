@@ -29,7 +29,7 @@ jobs:
           npx cap init "Panther Calculator" "com.panther.calculator" --web-dir www
           npx cap add android
           npx cap sync android
-        mkdir -p assets
+             mkdir -p assets
         cp 1798194410877.jpg assets/icon.png
         npm install -D @capacitor/assets
         npx capacitor-assets generate --android --iconBackgroundColor '#111827' --iconBackgroundColorDark '#111827'
